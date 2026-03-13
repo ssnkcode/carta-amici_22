@@ -113,7 +113,7 @@
   },
   {
     "id": 15,
-    "titulo": "Hamburguesa Amici $10.000 <br> promo 2x $10.000",
+    "titulo": "Hamburguesa Amici $10.000",
     "precio": 10000,
     "categoria": "Hamburguesas",
     "descripcion": "",
@@ -185,7 +185,7 @@
   },
   {
     "id": 19,
-    "titulo": "Promo Sándwich Milanesa (2x $25.000) <br> con papas",
+    "titulo": "Promo Sándwich Milanesa (2x $25Fhambue.000) <br> con papas",
     "precio": 25000,
     "categoria": "Sandwiches",
     "descripcion": null,
